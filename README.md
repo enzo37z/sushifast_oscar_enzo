@@ -1,5 +1,5 @@
 # sushifast_oscar_enzo
-# TP3 – ANTUNES & BAER
+TP3 – ANTUNES & BAER
 L’objectif principal est de mettre en pratique :
 
 l’organisation d’un projet web,
@@ -55,12 +55,12 @@ TP3_ANTUNES_BAER/
 
 Installation et lancement du projet
 
-### 1️⃣ Prérequis
+Prérequis
 
 * Avoir **Node.js** installé sur sa machine et **Vite**
 * Avoir **npm** (fourni avec Node.js)
 
-### 2️⃣ Installation des dépendances
+Installation des dépendances
 
 Dans le dossier du projet :
 
@@ -68,7 +68,7 @@ Dans le dossier du projet :
 npm install
 ```
 
-### 3️⃣ Lancement du projet
+Lancement du projet
 
 Selon la configuration du projet :
 
@@ -84,7 +84,7 @@ npm run dev
 
 ---
 
-## 📄 Rôle des fichiers principaux
+Rôle des fichiers principaux
 
 * **package.json** :
 
